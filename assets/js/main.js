@@ -34,6 +34,7 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isInter
 document.querySelectorAll('.stg').forEach(function(n){io.observe(n)});
 var wm=new Map(),io2=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){(wm.get(e.target)||[]).forEach(function(n){n.classList.add('in')});io2.unobserve(e.target)}})},{threshold:.05});
 document.querySelectorAll('.wipe').forEach(function(n){var q=n.parentElement;if(!wm.has(q)){wm.set(q,[]);io2.observe(q)}wm.get(q).push(n)});
+setTimeout(function(){document.querySelectorAll('.wipe').forEach(function(n){n.classList.add('in')})},4000);
 var hero=document.querySelector('.hero');
 if(!reduce&&matchMedia('(hover:hover)').matches){
 hero.addEventListener('pointermove',function(e){var r=hero.getBoundingClientRect();hero.style.setProperty('--mx',((e.clientX-r.left)/r.width*100).toFixed(1)+'%');hero.style.setProperty('--my',((e.clientY-r.top)/r.height*100).toFixed(1)+'%')});
