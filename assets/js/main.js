@@ -23,3 +23,17 @@ document.querySelectorAll('.rv').forEach(function(n){io.observe(n)});
 var io2=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;io2.unobserve(e.target);var el=e.target,t=+el.dataset.n,x=el.dataset.x||'',s=performance.now();if(reduce){el.textContent=t+x;return}(function st(n){var p=Math.min((n-s)/1200,1);el.textContent=Math.round(t*(1-Math.pow(1-p,3)))+(p===1?x:'');if(p<1)requestAnimationFrame(st)})(s)})},{threshold:.5});
 document.querySelectorAll('[data-n]').forEach(function(n){io2.observe(n)});
 })();
+
+(function(){
+var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches,nav=document.getElementById('nav');
+var h=document.querySelector('.hero h1');
+if(h&&!reduce){var ws=h.textContent.trim().split(/\s+/);h.textContent='';ws.forEach(function(w,i){var s=document.createElement('span'),n=document.createElement('i');s.className='w';n.textContent=w;n.style.setProperty('--i',i);s.appendChild(n);h.appendChild(s);if(i<ws.length-1)h.appendChild(document.createTextNode(' '))})}
+var pg=document.getElementById('prog'),ly=0;
+addEventListener('scroll',function(){var y=scrollY,m=document.documentElement.scrollHeight-innerHeight;pg.style.transform='scaleX('+(m>0?y/m:0).toFixed(3)+')';nav.classList.toggle('hide',y>ly+4&&y>500);if(y<ly-4)nav.classList.remove('hide');ly=y},{passive:true});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.stg,.wipe').forEach(function(n){io.observe(n)});
+var hero=document.querySelector('.hero');
+if(!reduce&&matchMedia('(hover:hover)').matches){
+hero.addEventListener('pointermove',function(e){var r=hero.getBoundingClientRect();hero.style.setProperty('--mx',((e.clientX-r.left)/r.width*100).toFixed(1)+'%');hero.style.setProperty('--my',((e.clientY-r.top)/r.height*100).toFixed(1)+'%')});
+document.querySelectorAll('.pc').forEach(function(c){c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform='perspective(900px) rotateY('+(x*6).toFixed(2)+'deg) rotateX('+(-y*6).toFixed(2)+'deg) translateY(-4px)'});c.addEventListener('pointerleave',function(){c.style.transform=''})})}
+})();
