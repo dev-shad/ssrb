@@ -168,3 +168,5 @@ nav ul a{position:relative}nav ul a::after{content:"";position:absolute;left:0;r
 .cta .bgi{animation:drift 12s ease-in-out infinite alternate}
 .list div{transition:padding .3s,background .3s}.list div:hover{padding-left:14px;background:rgba(224,160,67,.12)}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.stg>*{opacity:1;translate:none}.wipe{clip-path:none}.sp{display:none}}
+
+.cols figure:nth-child(2){transition-delay:.15s}.cols figure:nth-child(3){transition-delay:.3s}
