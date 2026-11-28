@@ -1,3 +1,5 @@
 .rv{opacity:1!important;transform:none!important}
 .marq div{animation:none}
 .stg>*{opacity:1!important;translate:none!important}.wipe{clip-path:none!important}
+.pre,.cur,.prev,.grain{display:none!important}.hero,.hero *{animation-play-state:running!important}
+.rs{height:auto;padding:90px 0}.rs-st{position:static;height:auto;display:block}.rs-3d{display:block;margin:40px 5vw}.rg{width:auto;aspect-ratio:auto;transform:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}.rc{position:relative;aspect-ratio:4/3;transform:none!important;backface-visibility:visible}.rs-c,.bld{display:none}

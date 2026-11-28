@@ -11,39 +11,55 @@
 <meta property="og:title" content="SSRB Builders | Design. Build. Supply.">
 <meta property="og:description" content="MEPF design, installation and supply for commercial, industrial and residential projects.">
 <meta property="og:type" content="website">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.png" type="image/png" sizes="128x128">
 <link rel="preload" href="assets/fonts/manrope-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/style.css?v=3">
+<link rel="stylesheet" href="assets/css/style.css?v=10">
 <noscript><link rel="stylesheet" href="assets/css/noscript.css"></noscript>
-<script src="assets/js/main.js?v=3" defer></script>
+<script src="assets/js/pre.js?v=8" defer></script>
+<script src="assets/js/main.js?v=8" defer></script>
+<script src="assets/js/fx.js?v=8" defer></script>
+<script src="assets/js/scroll3d.js?v=9" defer></script>
+<script type="module" src="assets/js/lab.js?v=8"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <div class="prog" id="prog"></div>
-<nav id="nav"><a class="logo" href="#top"><i></i>SSRB Builders</a>
-<ul><li><a href="#about">Company</a></li><li><a href="#capabilities">Capabilities</a></li><li><a href="#projects">Projects</a></li><li><a href="#gallery">Field work</a></li></ul>
+<div class="pre" id="pre" aria-hidden="true"><img src="assets/img/logo.png" width="507" height="341" alt=""><div class="pc2"><span id="pn">0</span><b>%</b></div></div>
+<div class="cur" id="cur" aria-hidden="true"><span id="curl"></span></div><div class="grain" aria-hidden="true"></div><div class="prev" id="prev" aria-hidden="true"><img src="assets/img/west.jpg" alt="" width="1000" height="563"></div>
+<nav id="nav"><a class="logo" href="#top" aria-label="SSRB Builders home"><img src="assets/img/logo.png" width="507" height="341" alt="SSRB Builders, Design Build Supply"></a>
+<ul><li><a href="#work">Work</a></li><li><a href="#products">Products</a></li><li><a href="#lab">3D Lab</a></li><li><a href="#about">Company</a></li><li><a href="#capabilities">Capabilities</a></li><li><a href="#projects">Projects</a></li><li><a href="#gallery">Field work</a></li></ul>
 <a class="btn" href="#contact">Request a quote</a></nav>
 
 <header class="hero" id="top">
-<div class="bg" data-bg="0.35"><img src="assets/img/hero.jpg" width="600" height="400" fetchpriority="high" decoding="async" alt=""></div><div class="g"></div><span class="o o1"></span><span class="o o2"></span><div class="sp"></div><svg class="sky" viewBox="0 -130 1440 370" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false"><g class="bd"><rect x="40" y="120" width="90" height="120"/><rect x="150" y="70" width="70" height="170"/><rect x="240" y="150" width="110" height="90"/><rect x="370" y="40" width="80" height="200"/><rect x="470" y="110" width="100" height="130"/><rect x="590" y="80" width="70" height="160"/><rect x="690" y="140" width="120" height="100"/><rect x="830" y="30" width="90" height="210"/><rect x="940" y="100" width="80" height="140"/><rect x="1040" y="60" width="100" height="180"/><rect x="1160" y="130" width="90" height="110"/><rect x="1270" y="90" width="80" height="150"/><rect x="1370" y="150" width="70" height="90"/></g><g class="crane"><path d="M875 30V-100"/><g class="jib"><path d="M780 -100H1020M875 -100V-135L780 -100M875 -135L1020 -100"/><g class="hook"><path d="M960 -100V-50"/><rect x="950" y="-50" width="20" height="14"/></g></g></g></svg>
+<div class="bg"><img src="assets/img/hero.jpg" width="600" height="400" fetchpriority="high" decoding="async" alt=""></div><div class="g"></div><span class="o o1"></span><span class="o o2"></span><div class="sp"></div><svg class="sky" viewBox="0 -130 1440 370" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false"><g class="bd"><rect x="40" y="120" width="90" height="120"/><rect x="150" y="70" width="70" height="170"/><rect x="240" y="150" width="110" height="90"/><rect x="370" y="40" width="80" height="200"/><rect x="470" y="110" width="100" height="130"/><rect x="590" y="80" width="70" height="160"/><rect x="690" y="140" width="120" height="100"/><rect x="830" y="30" width="90" height="210"/><rect x="940" y="100" width="80" height="140"/><rect x="1040" y="60" width="100" height="180"/><rect x="1160" y="130" width="90" height="110"/><rect x="1270" y="90" width="80" height="150"/><rect x="1370" y="150" width="70" height="90"/></g><g class="crane"><path d="M875 30V-100"/><g class="jib"><path d="M780 -100H1020M875 -100V-135L780 -100M875 -135L1020 -100"/><g class="hook"><path d="M960 -100V-50"/><rect x="950" y="-50" width="20" height="14"/></g></g></g></svg>
 <div class="wrap in">
 <div><div class="pill"><b>16 years</b>Design · Build · Supply</div>
 <h1>Engineering that keeps industry running.</h1>
 <p>One team for plumbing, fire protection, electrical, mechanical and prefabricated structures, from the first drawing to the final handover.</p>
-<div class="row"><a class="btn" href="#contact">Start a project</a><a class="btn out" href="#projects">View projects</a></div></div>
-<aside class="panel" data-p="-0.07" aria-label="Active projects"><p class="ph">Active projects<span>Live</span></p>
+<div class="row"><a class="btn" href="#contact">Start a project</a><a class="btn out" href="#lab">Explore the 3D lab</a></div></div>
+<aside class="panel" aria-label="Active projects"><p class="ph">Active projects<span>Live</span></p>
 <div class="job"><img src="assets/img/west.jpg" width="450" height="230" loading="lazy" decoding="async" alt=""><div><b>Westwind, Lancaster New City</b><small>Mechanical and electrical · Cavite</small></div></div>
 <div class="job"><img src="assets/img/prime.jpg" width="960" height="707" loading="lazy" decoding="async" alt=""><div><b>Primehomes Building 8</b><small>Mechanical and plumbing · Quezon City</small></div></div>
 <div class="job"><img src="assets/img/legis.jpg" width="1000" height="563" loading="lazy" decoding="async" alt=""><div><b>Legislative Building</b><small>Cabling and 20 panel boards · Valenzuela</small></div></div>
 <div class="job"><img src="assets/img/paso.jpg" width="1000" height="665" loading="lazy" decoding="async" alt=""><div><b>3S Paso De Blas Building</b><small>21 pumps, fire and jockey pumps · Valenzuela</small></div></div></aside>
-</div></header>
+</div><div class="scrl" aria-hidden="true">Scroll<i></i></div></header>
 <main id="main">
 <div class="marq" aria-hidden="true"><div><span>The Land Boracay</span><span>MaryMart Mall</span><span>Century Diamond Tower</span><span>Philip Morris Fortune Tobacco</span><span>Medical City Iloilo</span><span>Lime Hotel El Nido</span><span>Valenzuela Hospital</span><span>Westernland Property</span><span>Crystal Sand Boracay</span><span>The Land Boracay</span><span>MaryMart Mall</span><span>Century Diamond Tower</span><span>Philip Morris Fortune Tobacco</span><span>Medical City Iloilo</span><span>Lime Hotel El Nido</span><span>Valenzuela Hospital</span><span>Westernland Property</span><span>Crystal Sand Boracay</span></div></div>
 
 <div class="marq alt" aria-hidden="true"><div><span>The Land Boracay</span><span>MaryMart Mall</span><span>Fire sprinkler systems</span><span>Fire pumps</span><span>Panel boards</span><span>Transformers</span><span>Generator sets</span><span>Prefabricated containers</span><span>Plumbing</span><span>Ducting works</span><span>Solar systems</span><span>CCTV</span><span>The Land Boracay</span><span>MaryMart Mall</span><span>Fire sprinkler systems</span><span>Fire pumps</span><span>Panel boards</span><span>Transformers</span><span>Generator sets</span><span>Prefabricated containers</span><span>Plumbing</span><span>Ducting works</span><span>Solar systems</span><span>CCTV</span></div></div>
 
+<section class="lab" id="lab"><div class="wrap">
+<span class="kick gold">3D Building Lab</span><h2>See every system inside the building.</h2>
+<p class="lead soft">Drag to rotate. Pull the floors apart to see how plumbing, fire protection, electrical and mechanical systems fit together before a single pipe is installed.</p>
+<div class="lab-grid">
+<div class="stage" id="stage"><canvas id="gl" role="img" aria-label="Interactive 3D model of a six-storey building showing structure, plumbing, fire protection, electrical and HVAC layers"></canvas><img class="fb" src="assets/img/crew.jpg" alt="Site team reviewing a building under construction" width="1000" height="774" loading="lazy" decoding="async"><span class="hint">Drag to rotate</span></div>
+<div class="ctl"><h3>Layers</h3><div class="lays" id="lay" role="group" aria-label="Building layers"></div>
+<label for="ex">Explode view</label><input type="range" id="ex" min="0" max="100" value="55">
+<p class="info" id="info" aria-live="polite"></p><button class="btn" id="auto" type="button">Pause rotation</button></div>
+</div></div></section>
+
 <section id="about"><div class="wrap about">
-<div class="fr wipe"><img data-p="0.06" src="assets/img/crew.jpg" width="1000" height="774" loading="lazy" decoding="async" alt="Site team reviewing a building under construction"><div class="badge"><b>MEPF</b>Signed and sealed plans by licensed professionals</div></div>
+<div class="fr wipe"><img src="assets/img/crew.jpg" width="1000" height="774" loading="lazy" decoding="async" alt="Site team reviewing a building under construction"><div class="badge"><b>MEPF</b>Signed and sealed plans by licensed professionals</div></div>
 <div class="rv"><span class="kick">About SSRB Builders</span><h2>Design, build and supply under one roof.</h2>
 <p class="lead">We provide consultancy and design for structural, mechanical, electrical, plumbing and fire protection works, then deliver the materials and installation for commercial, industrial and residential buildings.</p>
 <ul class="checks stg"><li>Plans and compliance certificates prepared by licensed professionals, including ASEP members.</li><li>More than a thousand products from A-brands, with technical and logistic support.</li><li>Zero accidents is the standard: safety planned into every task, every day.</li></ul></div>
@@ -57,13 +73,22 @@
 <div class="tabs" role="tablist" id="tabs"></div>
 <div class="tp" id="tp" role="tabpanel"></div></div></section>
 
+<div class="bm" aria-hidden="true"><div><span>Design</span><span class="o">Build</span><span>Supply</span><span>Design</span><span class="o">Build</span><span>Supply</span><span>Design</span><span class="o">Build</span><span>Supply</span><span>Design</span><span class="o">Build</span><span>Supply</span><span>Design</span><span class="o">Build</span><span>Supply</span><span>Design</span><span class="o">Build</span><span>Supply</span></div></div>
+<section class="idx" id="work"><div class="wrap"><span class="kick gold">Selected work</span><h2>Projects we are proud of.</h2><ul class="rows"><li class="row" data-img="assets/img/west.jpg"><span class="n">01</span><h3>Westwind at Lancaster New City</h3><span class="s">Mechanical and electrical</span><span class="p">General Trias, Cavite</span></li><li class="row" data-img="assets/img/prime.jpg"><span class="n">02</span><h3>Primehomes Building 8</h3><span class="s">Mechanical, plumbing and sanitary</span><span class="p">Quezon City</span></li><li class="row" data-img="assets/img/legis.jpg"><span class="n">03</span><h3>Legislative Building</h3><span class="s">Cabling and panel boards</span><span class="p">Valenzuela</span></li><li class="row" data-img="assets/img/paso.jpg"><span class="n">04</span><h3>3S Paso De Blas Building</h3><span class="s">Pumps and fire protection</span><span class="p">Valenzuela</span></li><li class="row" data-img="assets/img/pipes2.jpg"><span class="n">05</span><h3>Century Diamond Tower</h3><span class="s">Plumbing, 11 floors</span><span class="p">Makati</span></li><li class="row" data-img="assets/img/trench.jpg"><span class="n">06</span><h3>Port San Juan Marketplace and Hostel</h3><span class="s">Plumbing works</span><span class="p">La Union</span></li><li class="row" data-img="assets/img/ctrl.jpg"><span class="n">07</span><h3>Security system</h3><span class="s">Cabling and installation</span><span class="p">Field work</span></li><li class="row" data-img="assets/img/rack.jpg"><span class="n">08</span><h3>Data and communications</h3><span class="s">Structured cabling</span><span class="p">Field work</span></li><li class="row" data-img="assets/img/alarm.jpg"><span class="n">09</span><h3>Fire alarm system</h3><span class="s">Devices and panels</span><span class="p">Field work</span></li></ul></div></section>
+
+<section class="rs" id="products"><div class="rs-st">
+<div class="rs-h"><span class="kick gold">Product lines</span><h2>Everything a site needs, on one ring.</h2><p class="lead soft">Keep scrolling to turn it.</p></div>
+<div class="rs-3d"><div class="rg" id="rg"><figure class="rc"><img src="assets/img/prod-sprinkler.jpg" alt="Fire sprinkler system" loading="lazy" decoding="async"><figcaption>Fire sprinkler system</figcaption></figure><figure class="rc"><img src="assets/img/prod-pump.jpg" alt="Fire pumps" loading="lazy" decoding="async"><figcaption>Fire pumps</figcaption></figure><figure class="rc"><img src="assets/img/prod-valves.jpg" alt="Valves" loading="lazy" decoding="async"><figcaption>Valves</figcaption></figure><figure class="rc"><img src="assets/img/prod-pipes.jpg" alt="Steel pipes" loading="lazy" decoding="async"><figcaption>Steel pipes</figcaption></figure><figure class="rc"><img src="assets/img/prod-transformer.jpg" alt="Transformers" loading="lazy" decoding="async"><figcaption>Transformers</figcaption></figure><figure class="rc"><img src="assets/img/prod-panel.jpg" alt="Panel boards" loading="lazy" decoding="async"><figcaption>Panel boards</figcaption></figure><figure class="rc"><img src="assets/img/prod-generator.jpg" alt="Generator sets" loading="lazy" decoding="async"><figcaption>Generator sets</figcaption></figure><figure class="rc"><img src="assets/img/prod-cctv.jpg" alt="CCTV" loading="lazy" decoding="async"><figcaption>CCTV</figcaption></figure><figure class="rc"><img src="assets/img/prod-container.jpg" alt="Prefabricated containers" loading="lazy" decoding="async"><figcaption>Prefabricated containers</figcaption></figure><figure class="rc"><img src="assets/img/prod-house.jpg" alt="Prefabricated houses" loading="lazy" decoding="async"><figcaption>Prefabricated houses</figcaption></figure></div></div>
+<div class="rs-c" aria-live="polite"><span class="rs-n" id="pno">01 / 10</span><b id="pn2">Fire sprinkler system</b><span id="pc2">Fire protection</span><i class="rs-b"><u id="pbar"></u></i></div>
+</div></section>
+
 <section class="proj" id="projects"><div class="wrap">
 <span class="kick">Ongoing projects</span><h2>Building across the Philippines right now.</h2>
 <div class="pg stg">
-<div class="pc c7"><div class="fr"><img data-p="0.07" src="assets/img/west.jpg" width="450" height="230" loading="lazy" decoding="async" alt="Westwind at Lancaster New City"></div><div class="t"><small>General Trias, Cavite</small><h3>Westwind at Lancaster New City</h3><p>Mechanical and electrical works for Buildings 1A and 2A.</p></div></div>
-<div class="pc c5"><div class="fr"><img data-p="0.07" src="assets/img/prime.jpg" width="960" height="707" loading="lazy" decoding="async" alt="Primehomes Building 8"></div><div class="t"><small>Quezon City</small><h3>Primehomes Building 8</h3><p>Mechanical, plumbing and sanitary works to approved plans.</p></div></div>
-<div class="pc c5"><div class="fr"><img data-p="0.07" src="assets/img/legis.jpg" width="1000" height="563" loading="lazy" decoding="async" alt="Legislative Building, Valenzuela"></div><div class="t"><small>Brgy. Karuhatan, Valenzuela</small><h3>Legislative Building</h3><p>Cabling system and 20 LVSG panel boards.</p></div></div>
-<div class="pc c7"><div class="fr"><img data-p="0.07" src="assets/img/paso.jpg" width="1000" height="665" loading="lazy" decoding="async" alt="3S Paso De Blas Building"></div><div class="t"><small>Valenzuela</small><h3>3S Paso De Blas Building</h3><p>21 unit pumps, fire pumps and jockey pumps.</p></div></div>
+<div class="pc c7"><div class="fr"><img src="assets/img/west.jpg" width="450" height="230" loading="lazy" decoding="async" alt="Westwind at Lancaster New City"></div><div class="t"><small>General Trias, Cavite</small><h3>Westwind at Lancaster New City</h3><p>Mechanical and electrical works for Buildings 1A and 2A.</p></div></div>
+<div class="pc c5"><div class="fr"><img src="assets/img/prime.jpg" width="960" height="707" loading="lazy" decoding="async" alt="Primehomes Building 8"></div><div class="t"><small>Quezon City</small><h3>Primehomes Building 8</h3><p>Mechanical, plumbing and sanitary works to approved plans.</p></div></div>
+<div class="pc c5"><div class="fr"><img src="assets/img/legis.jpg" width="1000" height="563" loading="lazy" decoding="async" alt="Legislative Building, Valenzuela"></div><div class="t"><small>Brgy. Karuhatan, Valenzuela</small><h3>Legislative Building</h3><p>Cabling system and 20 LVSG panel boards.</p></div></div>
+<div class="pc c7"><div class="fr"><img src="assets/img/paso.jpg" width="1000" height="665" loading="lazy" decoding="async" alt="3S Paso De Blas Building"></div><div class="t"><small>Valenzuela</small><h3>3S Paso De Blas Building</h3><p>21 unit pumps, fire pumps and jockey pumps.</p></div></div>
 </div></div></section>
 
 <section><div class="wrap"><span class="kick">How we work</span><h2>From drawing board to handover.</h2>
@@ -71,19 +96,28 @@
 
 <section class="gal" id="gallery"><div class="wrap"><span class="kick">Field work</span><h2>Photos from our job sites.</h2>
 <div class="cols" id="cols">
-<div data-c="0.05"><figure class="wipe fr ar43"><img src="assets/img/pipes1.jpg" width="512" height="375" loading="lazy" decoding="async" alt="Blue and orange pipework"><figcaption>Waterline, Philip Morris</figcaption></figure><figure class="wipe fr ar34"><img src="assets/img/tech.jpg" width="522" height="696" loading="lazy" decoding="async" alt="Technician at a control panel"><figcaption>Security system</figcaption></figure><figure class="wipe fr ar43"><img src="assets/img/trench.jpg" width="634" height="316" loading="lazy" decoding="async" alt="Drainage trench installation"><figcaption>Port San Juan</figcaption></figure></div>
-<div data-c="-0.06"><figure class="wipe fr ar34"><img src="assets/img/pipes2.jpg" width="514" height="374" loading="lazy" decoding="async" alt="Orange plumbing risers"><figcaption>Century Diamond Tower</figcaption></figure><figure class="wipe fr ar43"><img src="assets/img/rack.jpg" width="578" height="433" loading="lazy" decoding="async" alt="Structured cabling rack"><figcaption>Data and communications</figcaption></figure><figure class="wipe fr ar34"><img src="assets/img/alarm.jpg" width="458" height="610" loading="lazy" decoding="async" alt="Fire alarm devices"><figcaption>Fire alarm system</figcaption></figure></div>
-<div data-c="0.1"><figure class="wipe fr ar43"><img src="assets/img/ctrl.jpg" width="578" height="433" loading="lazy" decoding="async" alt="Monitoring room installation"><figcaption>Cabling and security</figcaption></figure><figure class="wipe fr ar34"><img src="assets/img/panel.jpg" width="485" height="647" loading="lazy" decoding="async" alt="Technician at a fire panel"><figcaption>Fire alarm panel</figcaption></figure><figure class="wipe fr ar43"><img src="assets/img/site.jpg" width="1000" height="701" loading="lazy" decoding="async" alt="Aerial view of a building site"><figcaption>Sustainable building</figcaption></figure></div>
+<div><figure class="wipe fr ar43"><img src="assets/img/pipes1.jpg" width="512" height="375" loading="lazy" decoding="async" alt="Blue and orange pipework"><figcaption>Waterline, Philip Morris</figcaption></figure><figure class="wipe fr ar34"><img src="assets/img/tech.jpg" width="522" height="696" loading="lazy" decoding="async" alt="Technician at a control panel"><figcaption>Security system</figcaption></figure><figure class="wipe fr ar43"><img src="assets/img/trench.jpg" width="634" height="316" loading="lazy" decoding="async" alt="Drainage trench installation"><figcaption>Port San Juan</figcaption></figure></div>
+<div><figure class="wipe fr ar34"><img src="assets/img/pipes2.jpg" width="514" height="374" loading="lazy" decoding="async" alt="Orange plumbing risers"><figcaption>Century Diamond Tower</figcaption></figure><figure class="wipe fr ar43"><img src="assets/img/rack.jpg" width="578" height="433" loading="lazy" decoding="async" alt="Structured cabling rack"><figcaption>Data and communications</figcaption></figure><figure class="wipe fr ar34"><img src="assets/img/alarm.jpg" width="458" height="610" loading="lazy" decoding="async" alt="Fire alarm devices"><figcaption>Fire alarm system</figcaption></figure></div>
+<div><figure class="wipe fr ar43"><img src="assets/img/ctrl.jpg" width="578" height="433" loading="lazy" decoding="async" alt="Monitoring room installation"><figcaption>Cabling and security</figcaption></figure><figure class="wipe fr ar34"><img src="assets/img/panel.jpg" width="485" height="647" loading="lazy" decoding="async" alt="Technician at a fire panel"><figcaption>Fire alarm panel</figcaption></figure><figure class="wipe fr ar43"><img src="assets/img/site.jpg" width="1000" height="701" loading="lazy" decoding="async" alt="Aerial view of a building site"><figcaption>Sustainable building</figcaption></figure></div>
 </div>
 <div class="list stg">
 <div>MaryMart Mall<span>Aircon and sprinkler</span></div><div>The Land Boracay<span>Sprinkler system</span></div><div>Westernland Towers 1 and 2<span>HVAC ducting</span></div><div>Century Diamond Tower, Makati<span>Plumbing, 11 floors</span></div><div>Valenzuela Hospital<span>Plumbing and fire protection</span></div><div>Lime Hotel El Nido<span>Fire protection</span></div><div>Navy Barracks, Cebu<span>Prefabricated containers</span></div><div>Camotes Island Powerplant<span>Supply and installation</span></div></div>
 </div></section>
 
-<section class="cta" id="contact"><div class="bgi" data-bg="0.2"></div><div class="wrap">
+<section class="cta" id="contact"><div class="bgi"></div><div class="wrap">
 <div class="rv"><span class="kick gold">Contact</span><h2>Planning a project? Let’s talk.</h2><p class="lead soft">Share your scope and we will meet you at a time and place that suits you.</p><p class="lg">Registered with DTI, BIR and the City of Iloilo. Insured and bondable.</p></div>
-<dl class="box rv"><div><dt>Office</dt><dd>Block 11, Lot 1, Door 1, Kasoy Street, Villa San Lorenzo, Loboc, Lapaz, Iloilo City</dd></div><div><dt>Email</dt><dd><a href="mailto:sherlysbn@gmail.com">sherlysbn@gmail.com</a><br><a href="mailto:ssrbindlsupply@yahoo.com.ph">ssrbindlsupply@yahoo.com.ph</a></dd></div><div><dt>Phone</dt><dd><a href="tel:+63335177238">(033) 517-7238</a> · <a href="tel:+639602241075">0960-224-1075</a> · <a href="tel:+639667138683">0966-713-8683</a></dd></div><div><dt>Managing owner</dt><dd>Ms. Sherly Villaceran Sabino</dd></div></dl></div></section>
+<dl class="box rv">
+<div class="full"><dt>Office address</dt><dd>Block 11, Lot 1, Door 1, Kasoy Street, Villa San Lorenzo, Loboc Lapaz Iloilo City</dd></div>
+<div><dt>Email</dt><dd><a href="mailto:ssrbindlsupply@yahoo.com.ph">ssrbindlsupply@yahoo.com.ph</a><br><a href="mailto:sherlysbn@gmail.com">sherlysbn@gmail.com</a></dd></div>
+<div><dt>Website</dt><dd><a href="https://ssrbindlsupply.ecwid.com" rel="noopener noreferrer">ssrbindlsupply.ecwid.com</a></dd></div>
+<div><dt>Contact numbers</dt><dd>Tel: <a href="tel:+63335177238">(033) 517-7238</a><br>Fax: (033) 503-47-10<br>Globe: <a href="tel:+639602241075">0960-224-1075</a><br>Smart: <a href="tel:+639667138683">0966-713-8683</a></dd></div>
+<div class="full"><dt>Social media</dt><dd>Twitter: ssrbinlsupply · Facebook: SSRB Industrial Supply · Skype: ssrbindlsupply</dd></div>
+<div class="full"><dt>Registration</dt><dd>DTI: 03701620 · TIN: 274 269 064 000 · Permit: 0012465</dd></div>
+<div class="full"><dt>Managing owner</dt><dd>Ms. Sherly Villaceran Sabino</dd></div>
+</dl></div></section>
 </main>
-<footer>© SSRB Builders · Design. Build. Supply.</footer>
+<footer><img class="flogo" src="assets/img/logo.png" width="507" height="341" alt="" loading="lazy" decoding="async"><p>© SSRB Builders · Design. Build. Supply.</p></footer>
+<aside class="bld" id="bld" aria-hidden="true"><div class="stack"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span id="bpc">0%</span><small>Built</small></aside>
 
 </body>
 </html>
