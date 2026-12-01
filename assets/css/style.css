@@ -288,3 +288,11 @@ body.hov .cur{display:block;position:fixed;left:0;top:0;z-index:90;pointer-event
 .rs-st{padding-top:96px}.rs-3d{perspective:2200px;--r:420px;margin:6px 0 34px}.rg{width:min(240px,42vw)}.rc.on{--s:1.1}
 @media(max-width:700px){.rs-3d{--r:310px}.rg{width:min(190px,48vw)}}
 .rs-3d{margin:0 0 64px}.rs-c{margin-top:8px}
+
+/* contact alignment */
+.cta .wrap{grid-template-columns:minmax(0,.85fr) minmax(0,1.35fr);align-items:center;gap:5vw}
+.cta .box{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px 32px;align-items:start}
+.cta .box dd{overflow-wrap:break-word}
+.cta .box dd a{white-space:nowrap}
+@media(max-width:1000px){.cta .wrap{grid-template-columns:minmax(0,1fr);align-items:start;gap:40px}}
+@media(max-width:560px){.cta .box{grid-template-columns:minmax(0,1fr)}}
